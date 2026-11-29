@@ -13,7 +13,7 @@ Diseño, simulación y validación espectral de filtros digitales FIR (pasa-alta
 Diseñar y simular filtros digitales FIR pasa-altas (250 kHz) y pasa-banda (300–400 kHz) de 64 coeficientes con ventana de Hamming en Python (`scipy.signal`).
 Validar espectralmente su respuesta en frecuencia utilizando un receptor SDR ADALM-Pluto operando a una tasa de muestreo de 2.5 MSPS.
 
-# Repositorio Semanal - Grupo 07 (Noviembre 2026)
+# Repositorio Semanal - Grupo 07 ( 27 Noviembre 2026)
 
 - **Grupo:** Grupo 07
 - **Integrantes:**
