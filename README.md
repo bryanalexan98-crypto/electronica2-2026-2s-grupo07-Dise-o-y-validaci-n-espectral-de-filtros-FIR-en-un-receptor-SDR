@@ -1,26 +1,37 @@
-# electronica2-2026-2s-grupo07-Dise-o-y-validaci-n-espectral-de-filtros-FIR-en-un-receptor-SDR
-Diseño, simulación y validación espectral de filtros digitales FIR (pasa-altas y pasa-banda) en un receptor SDR ADALM-Pluto con Python.
-# Proyecto del Segundo Parcial - Electrónica II (TEP220342)
+# Diseño y validación espectral de filtros FIR en un receptor SDR
 
-- **Grupo:** Grupo 07
-- **Proyecto asignado:** Diseño y validación espectral de filtros FIR en un receptor SDR
-- **Integrantes:**
-  - Bryan Alexander Bonilla Mayorga. bryan.bonilla@unach.edu.ec 
-  - Cristian Alexander Asqui Jiménez. alexander.asqui@unach.edu.ec
-  - Victor Elias Remache Guillin. victor.remache@unach.edu.ec
+Diseño, simulación y validación espectral de filtros digitales FIR (paso alto y paso banda) en un receptor SDR ADALM-Pluto con Python.
 
-## Objetivo
-Diseñar y simular filtros digitales FIR pasa-altas (250 kHz) y pasa-banda (300–400 kHz) de 64 coeficientes con ventana de Hamming en Python (`scipy.signal`).
-Validar espectralmente su respuesta en frecuencia utilizando un receptor SDR ADALM-Pluto operando a una tasa de muestreo de 2.5 MSPS.
+**Proyecto del Segundo Parcial - Electrónica II (TEP220342)**, UNACH, período 2026-2S.
 
-# Repositorio Semanal - Grupo 07 ( 27 Noviembre 2026)
+## Equipo
 
-- **Grupo:** Grupo 07
-- **Integrantes:**
-  - Bryan Alexander Bonilla Mayorga
-  - Cristian Alexander Asqui Jiménez
-  - Victor Elias Remache Guillin
+**Grupo 07**
+- Bryan Alexander Bonilla Mayorga
+- Cristian Alexander Asqui Jiménez
+- Victor Elias Remache Guillin
 
 ## Objetivo
-Organizar y versionar los avances, scripts, simulaciones y documentación técnica de esta semana de trabajo en equipo.
-Desarrollar, validar y registrar los resultados obtenidos en el repositorio manteniendo la participación de todos los integrantes.
+
+Diseñar filtros digitales FIR paso alto (250 kHz) y paso banda (300 a 400 kHz) con ventana Hamming en Python (`scipy.signal`) y validar su respuesta en frecuencia sobre señales I/Q capturadas con un ADALM-Pluto a 2,5 MSPS. Si el equipo no está disponible, se valida con señales I/Q sintéticas.
+
+## Parámetros de diseño
+
+| Parámetro | Valor |
+|---|---|
+| Frecuencia de muestreo | 2,5 MSPS |
+| Filtro paso alto | fc = 250 kHz, 65 coeficientes, ventana Hamming |
+| Filtro paso banda | 300 a 400 kHz, 64 coeficientes, ventana Hamming |
+
+**Nota de diseño:** el paso alto usa 65 coeficientes y no 64, porque un FIR de longitud par tiene ganancia cero en la frecuencia de Nyquist y no puede ser paso alto.
+
+## Estructura del repositorio
+
+- `src/`: scripts de cada semana
+- `results/`: gráficas y coeficientes
+- `docs/`: reportes de validación espectral
+
+## Entregas semanales
+
+- **Semana 1 (27 de noviembre de 2026):** diseño de los filtros y respuesta en magnitud y fase.
+  Script: `src/semana1_diseno_filtros.py`. Figuras: `results/resp_hp.png` y `results/resp_bp.png`.
