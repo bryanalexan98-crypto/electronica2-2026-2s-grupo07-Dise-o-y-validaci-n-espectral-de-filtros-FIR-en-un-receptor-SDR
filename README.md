@@ -36,4 +36,4 @@ Diseñar filtros digitales FIR paso alto (250 kHz) y paso banda (300 a 400 kHz) 
 - **Semana 1 (27 de noviembre de 2026):** diseño de los filtros y respuesta en magnitud y fase.
   Script: `src/semana1_diseno_filtros.py`. Figuras: `results/resp_hp.png` y `results/resp_bp.png`.
   - **Semana 2:** señal I/Q sintética con tonos dentro y fuera de banda, filtrado y comparación de espectros (ruta de simulación, sin ADALM-Pluto).
-  Script: `src/semana2_senal_iq_filtrado.py`. Figuras: `results/semana2_espectros_hp.png` y `results/semana2_espectros_bp.png`.
+  Script: `src/semana2_senal_iq_filtrado.py`. Figuras: `results/semana2_espectros_hp.png` y `results/semana2_espectros_bp.png`  Reporte: `docs/reporte_semana2.pdf`.
