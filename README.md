@@ -37,5 +37,4 @@ Diseñar filtros digitales FIR paso alto (250 kHz) y paso banda (300 a 400 kHz) 
   Script: `src/semana1_diseno_filtros.py`. Figuras: `results/resp_hp.png` y `results/resp_bp.png`.
   - **Semana 2:** señal I/Q sintética con tonos dentro y fuera de banda, filtrado y comparación de espectros (ruta de simulación, sin ADALM-Pluto).
   Script: `src/semana2_senal_iq_filtrado.py`. Figuras: `results/semana2_espectros_hp.png` y `results/semana2_espectros_bp.png`  Reporte: `docs/reporte_semana2.pdf`.
- - **Semana 3:** transmisión y captura por el aire con el ADALM-Pluto (915 MHz, 2,5 MSPS), filtrado FIR y medición de atenuación y rizado (corrección y continuación del trabajo de la semana 2, ahora con el equipo real).
-  Script: `src/semana3_pluto_ota.py`. Figuras: `results/semana3_referencia_vs_tx.png`, `results/semana3_espectros_hp.png`, `results/semana3_espectros_bp.png` y `results/semana3_barrido_ganancia.png`. Reporte: `docs/reporte_semana3.pdf`.
+ - **Semana 3:** se completo el trabajo de la semana 2 pero con el pluto
